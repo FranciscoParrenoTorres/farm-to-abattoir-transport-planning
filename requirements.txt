@@ -1,0 +1,2 @@
+pyomo>=6.7
+highspy>=1.7   # optional: open-source MIP solver usable through Pyomo (solver name "appsi_highs")

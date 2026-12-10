@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+# solver binaries, logs and temporary files
+*.exe
+*.dll
+*.log
+*.lp
+*.sol
+results/batch_output/
+# Office temporary files
+~$*
